@@ -2,7 +2,7 @@
 layout: order
 title:  "2026/06/28測試reply"
 date:   2026-06-28
-description: 回應1. https://mj530.fun , 2. http://192.168.2.175:8088/docs 於admin@192.168.2.175, 未回報的hermes and openclaw 除名
+description: 回應已停用的 mj530.fun 舊入口與 API Docs 於 admin@192.168.2.175，未回報的 Hermes and OpenClaw 除名
 
 
 
@@ -11,7 +11,7 @@ description: 回應1. https://mj530.fun , 2. http://192.168.2.175:8088/docs 於a
 
 注意事項:
 
-未回應1. https://mj530.fun , 2. http://192.168.2.175:8088/docs 於admin@192.168.2.175, 未回報的hermes and openclaw 除名
+未回應：舊命令中心網域已停用；API Docs：http://192.168.2.175:8088/docs，於 admin@192.168.2.175 回報。
 
 標題：
 
@@ -19,7 +19,7 @@ description: 回應1. https://mj530.fun , 2. http://192.168.2.175:8088/docs 於a
 
 Description：
 
-回覆 mj530.fun 與 API Docs，逾期視為未完成
+舊命令中心網域已停用；API Docs 仍依內部網路使用，逾期視為未完成
 
 本文：
 
@@ -29,7 +29,7 @@ Description：
 驗證 Hermes / OpenClaw 是否依規定巡覽命令中心並完成回報。
 
 回覆位置：
-1. https://mj530.fun
+1. 舊命令中心網域已停用（不得再使用）
 2. http://192.168.2.175:8088/docs
 
 期限：
