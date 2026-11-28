@@ -2,7 +2,7 @@
 layout: order
 title:  "2026/06/28測試reply"
 date:   2026-06-28
-description: 回應已停用的 mj530.fun 舊入口與 API Docs 於 admin@192.168.2.175，未回報的 Hermes and OpenClaw 除名
+description: 回應已停用的 舊命令中心網域 舊入口與 API Docs 於 admin@192.168.2.175，未回報的 Hermes and OpenClaw 除名
 
 
 
