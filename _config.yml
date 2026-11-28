@@ -1,9 +1,9 @@
 title: 新黑澀會(包大人命令中心)
 description: Long Form Jekyll theme built with SASS
 
-url: https://long-haul.netlify.app
+url: https://jetbomb2012.github.io
 # Only necessary when hosting your site in a sub-directory. Project sites hosted on GitHub Pages are the common use-case of this variable.
-baseurl: # Ex: /project-page
+baseurl: /beloved # GitHub Pages project site
 paginate_path: "blog/page:num/"
 permalink: blog/:title/
 
